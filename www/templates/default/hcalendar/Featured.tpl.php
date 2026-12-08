@@ -5,7 +5,7 @@
         Featured Events
         <a
             class="dcf-txt-decor-hover"
-            href="<?php echo $context->getURL() ?>featured/.ics"
+            href="<?php echo $context->getURL() ?>.ics"
             aria-label="I C S for featured events"
         >
             <svg class="dcf-h-4 dcf-w-4 dcf-fill-current" focusable="false" width="24" height="24" viewBox="0 0 24 24">

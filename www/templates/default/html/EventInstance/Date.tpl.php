@@ -35,7 +35,7 @@
     }
 ?>
 <?php if ($context->eventdatetime->recurringtype !== "none"): ?>
-    <span class="date-wrapper">
+    <div class="date-wrapper">
         <svg
             class="dcf-h-4 dcf-w-4 dcf-fill-current"
             aria-hidden="true"
@@ -86,9 +86,9 @@
                 <?php endif; ?>
             </time>
         </div>
-    </span>
+    </div>
 <?php endif; ?>
-<span class="date-wrapper">
+<div class="date-wrapper">
     <svg
         class="dcf-h-4 dcf-w-4 dcf-fill-current"
         aria-hidden="true"
@@ -131,8 +131,8 @@
             </time>
         <?php endif; ?>
     </div>
-</span>
-<span class="time-wrapper">
+</div>
+<div class="time-wrapper">
     <svg
         class="dcf-h-4 dcf-w-4 dcf-fill-current"
         aria-hidden="true"
@@ -185,4 +185,4 @@
             ?>
         <?php endif; ?>
     </div>
-</span>
+</div>

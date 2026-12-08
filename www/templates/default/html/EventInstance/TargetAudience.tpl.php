@@ -5,7 +5,7 @@
 ?>
 
 <?php if (isset($event_target_audience) && count($event_target_audience) > 0): ?>
-<span class="target-audience">
+<div class="target-audience">
     <svg
         class="dcf-h-4 dcf-w-4 dcf-fill-current"
         aria-hidden="true"
@@ -29,7 +29,7 @@
                 $output .= '<a class="unl-prerender dcf-d-inline-block" href="' .
                     $frontend->getAudienceURL() .
                     '?audience=' .
-                    $current_audience->name .
+                    urlencode($current_audience->name) .
                     '" >';
                 $output .= $current_audience->name;
                 $output .= '</a>';
@@ -41,5 +41,5 @@
             echo $output;
         ?>
     </div>
-</span>
+</div>
 <?php endif; ?>

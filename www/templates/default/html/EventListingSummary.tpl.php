@@ -77,7 +77,7 @@ use UNL\UCBCN\Event\Occurrence;
                     <header class="unl-event-title">
                         <p class="dcf-bold dcf-mb-0 dcf-txt-h6 unl-lh-crop"><a class="dcf-txt-decor-hover dcf-card-link unl-darker-gray" href="<?php echo $url; ?>"><?php echo $event->displayTitle($eventinstance); ?></a></p><?php echo $subTitle; ?>
                     </header>
-                    <div class="unl-event-date dcf-flex-shrink-0 dcf-w-8 dcf-txt-center" datetime="<?php echo $datetimedate; ?>">
+                    <div class="unl-event-date dcf-flex-shrink-0 dcf-w-8 dcf-txt-center" data-datetime="<?php echo $datetimedate; ?>">
                         <span class="dcf-d-block dcf-txt-3xs dcf-pt-2 dcf-pb-1 dcf-uppercase dcf-bold unl-ls-2 unl-cream unl-bg-scarlet"><?php echo $month; ?></span>
                         <span class="dcf-d-block dcf-txt-h5 dcf-bold dcf-br-1 dcf-bb-1 dcf-bl-1 dcf-br-solid dcf-bb-solid dcf-bl-solid unl-br-light-gray unl-bb-light-gray unl-bl-light-gray unl-darker-gray dcf-bg-white"><?php echo $day; ?></span>
                     </div>

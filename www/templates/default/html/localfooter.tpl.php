@@ -10,7 +10,7 @@
 <div class="dcf-footer-group" id="dcf-footer-group-2">
   <h2 class="dcf-footer-group-heading" id="dcf-footer-group-2-heading">Related Links</h2>
   <ul class="dcf-footer-group-list" aria-labelledby="dcf-footer-group-2-heading" role="list">
-    <li><a href="https://wdn.unl.edu/documentation/unl-events">UNL Events Documentation</a></li>
+    <li><a href="https://wdn.unl.edu/public-info-apps-documentation/unl-events/">UNL Events Documentation</a></li>
     <li><a href="https://wdn.unl.edu/">Web Developer Network</a></li>
     <li><a href="https://dxg.unl.edu/">Digital Experience Group</a></li>
     <li><a href="https://ucomm.unl.edu/">University Communication</a></li>
