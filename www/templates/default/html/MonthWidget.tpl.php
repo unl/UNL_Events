@@ -2,7 +2,7 @@
 $prev = $context->getDateTime()->modify('-1 month');
 $next = $context->getDateTime()->modify('+1 month');
 ?>
-<div id="month-widget" class="monthwidget">
+<div class="monthwidget">
     <table class="wp-calendar dcf-table dcf-table-fixed dcf-table-bordered dcf-txt-sm dcf-w-100% unl-font-sans" data-datetime="<?php echo $context->getDateTime()->format('c') ?>">
         <caption class="dcf-pb-0 dcf-txt-sm dcf-regular unl-ls-0 unl-bg-darker-gray">
             <span class="dcf-d-flex dcf-flex-nowrap dcf-ai-center">
