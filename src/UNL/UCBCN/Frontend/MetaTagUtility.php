@@ -35,13 +35,13 @@ class MetaTagUtility {
     {
         $metaTagOutput = "";
 
-        $metaTagOutput .= '<meta name="description" content="' . $this->description . '">' . PHP_EOL;
+        $metaTagOutput .= '<meta name="description" content="' . htmlspecialchars($this->description, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') . '">' . PHP_EOL;
 
         $metaTagOutput .= '<meta property="og:site_name" content="UNL Events">' . PHP_EOL;
         $metaTagOutput .= '<meta property="og:url" content="' . $this->url . '">' . PHP_EOL;
         $metaTagOutput .= '<meta property="og:type" content="website">' . PHP_EOL;
-        $metaTagOutput .= '<meta property="og:title" content="' . $this->title . '">' . PHP_EOL;
-        $metaTagOutput .= '<meta property="og:description" content="' . $this->description . '">' . PHP_EOL;
+        $metaTagOutput .= '<meta property="og:title" content="' . htmlspecialchars($this->title, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') . '">' . PHP_EOL;
+        $metaTagOutput .= '<meta property="og:description" content="' . htmlspecialchars($this->description, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') . '">' . PHP_EOL;
 
         if (!empty($this->image)) {
             $metaTagOutput .= '<meta property="og:image" content="' . $this->image . '" />' . PHP_EOL;
@@ -60,8 +60,8 @@ class MetaTagUtility {
         $metaTagOutput .= '<meta property="twitter:domain" content="' . $this->getSiteURL() . '">' . PHP_EOL;
         $metaTagOutput .= '<meta property="twitter:site" content="' . $this->url . '">' . PHP_EOL;
         $metaTagOutput .= '<meta property="twitter:url" content="' . $this->url . '">' . PHP_EOL;
-        $metaTagOutput .= '<meta name="twitter:title" content="' . $this->title . '">' . PHP_EOL;
-        $metaTagOutput .= '<meta name="twitter:description" content="' . $this->description . '">' . PHP_EOL;
+        $metaTagOutput .= '<meta name="twitter:title" content="' . htmlspecialchars($this->title, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') . '">' . PHP_EOL;
+        $metaTagOutput .= '<meta name="twitter:description" content="' . htmlspecialchars($this->description, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') . '">' . PHP_EOL;
 
         if (!empty($this->image)) {
             $metaTagOutput .= '<meta property="twitter:image" content="' . $this->image . '" />' . PHP_EOL;
